@@ -1,0 +1,23 @@
+- q: Do I need experience to join?
+  a: No. Many members solved their first problem after joining. Start with the roadmap above and ask questions on Discord.
+
+- q: Is it only for CS majors?
+  a: No. Anyone at BU who enjoys problem solving is welcome, whatever their major or year.
+
+- q: When and where do you meet?
+  a: It changes each semester, so we announce every meeting and contest on Discord.
+
+- q: What is ICPC?
+  a: The International Collegiate Programming Contest. Teams of three share one computer and solve as many problems as they can in five hours. Regional winners advance toward the World Finals.
+
+- q: How do I get on an ICPC team?
+  a: Teams are formed each fall, usually from practice contest results and interest. Watch Discord for the announcement.
+
+- q: Does competitive programming help with interviews?
+  a: Yes. It builds the speed and fluency with data structures and algorithms that technical interviews test.
+
+- q: How do I get on the leaderboard?
+  a: Add your name and Codeforces handle to data/members.yml with a pull request. The board shows who improved their rating the most this semester.
+
+- q: Why do new Codeforces accounts climb the leaderboard so fast?
+  a: Codeforces gives every new account a rating boost over its first 6 rated contests, so newcomers often show big gains early on. That's intended. The board exists to motivate new members. For a fair start, we measure a newcomer's gain from their rating after their first contest, not from zero. Veterans, your gains are smaller but harder-earned!

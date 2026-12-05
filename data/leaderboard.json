@@ -1,0 +1,40 @@
+{
+  "semester": "Fall 2026",
+  "start": "2026-09-01",
+  "entries": [
+    {
+      "handle": "example_handle_2",
+      "name": "Student B",
+      "rank": "pupil",
+      "rank_class": "r-pupil",
+      "delta": 640,
+      "rating": 1260,
+      "baseline": 620,
+      "contests": 3
+    },
+    {
+      "handle": "example_handle_1",
+      "name": "Student A",
+      "rank": "expert",
+      "rank_class": "r-expert",
+      "delta": 175,
+      "rating": 1655,
+      "baseline": 1480,
+      "contests": 2
+    },
+    {
+      "handle": "example_handle_4",
+      "name": "Student D",
+      "rank": "candidate master",
+      "rank_class": "r-cm",
+      "delta": -45,
+      "rating": 1945,
+      "baseline": 1990,
+      "contests": 1
+    }
+  ],
+  "unranked": [
+    "example_handle_3"
+  ],
+  "invalid_handles": []
+}

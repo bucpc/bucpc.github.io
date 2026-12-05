@@ -1,0 +1,21 @@
+# ─────────────────────────────────────────────────────────────
+#  Leaderboard opt-in. Add yourself with a pull request to appear on the
+#  "Most improved this semester" board. Remove your entry any time to opt out.
+#
+#  name        required  how you want to appear
+#  codeforces  required  your Codeforces handle (exact spelling)
+#
+#  ⚠ SAMPLE DATA — replace with real members.
+# ─────────────────────────────────────────────────────────────
+
+- name: Student A
+  codeforces: example_handle_1
+
+- name: Student B
+  codeforces: example_handle_2
+
+- name: Student C
+  codeforces: example_handle_3
+
+- name: Student D
+  codeforces: example_handle_4

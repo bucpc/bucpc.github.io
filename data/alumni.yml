@@ -1,0 +1,29 @@
+# ─────────────────────────────────────────────────────────────
+#  Former members and where they are now.
+#  Only list people who agreed to be listed (the Google Form asks for consent).
+#
+#  name      required
+#  class     required  graduation year
+#  now       required  role and company / school, e.g. "Software Engineer @ Stripe"
+#  as_of     required  year the "now" info was true. Keeps old entries honest.
+#  linkedin  optional  full URL
+#
+#  Order does not matter; the site sorts by class year, newest first.
+#  ⚠ SAMPLE DATA — replace with real alumni.
+# ─────────────────────────────────────────────────────────────
+
+- name: Alex Sample
+  class: 2025
+  now: Software Engineer @ Example Corp
+  as_of: 2026
+  linkedin: https://www.linkedin.com/
+
+- name: Jordan Placeholder
+  class: 2025
+  now: PhD student in Theory of Computation @ Example University
+  as_of: 2026
+
+- name: Sam Demo
+  class: 2024
+  now: Quant Developer @ Sample Capital
+  as_of: 2025

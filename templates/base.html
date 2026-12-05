@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ site.tagline }}">
+  <meta property="og:title" content="{{ page_title }}">
+  <meta property="og:description" content="{{ site.tagline }}">
+  <meta name="theme-color" content="#0d0f12">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/"><span class="brand-mark">&gt;_</span> {{ site.short_name }}</a>
+      <nav class="nav" aria-label="Sections">
+        <a href="/#leaderboard">Leaderboard</a>
+        <a href="/#start">Start here</a>
+        <a href="/#train">Train</a>
+        <a href="/#competitions">Competitions</a>
+        <a href="/#alumni">Alumni</a>
+        <a href="/#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="{{ site.discord_invite }}">Join Discord</a>
+    </div>
+  </header>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <strong>{{ site.name }}</strong><br>
+        Boston University · <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+      </div>
+      <div class="footer-meta">
+        Content last updated {{ last_updated }} ·
+        <a href="{{ site.repo }}">Edit this site on GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="section page-head">
+  <div class="wrap">
+    <a class="back" href="/#competitions">← All competitions</a>
+    <p class="eyebrow">{{ c.year }}{% if c.date_label %} · {{ c.date_label }}{% endif %}{% if c.location %} · {{ c.location }}{% endif %}</p>
+    <h1>{{ c.name }}</h1>
+    {% if c.result %}<p class="lede">{{ c.result }}</p>{% endif %}
+    {% if c.details %}<p class="details">{{ c.details }}</p>{% endif %}
+    {% if c.link %}<p><a href="{{ c.link }}">Official results ↗</a></p>{% endif %}
+  </div>
+</section>
+
+{% if c.photos %}
+<section class="section">
+  <div class="wrap">
+    <div class="gallery">
+      {% for p in c.photos %}
+      <a href="/photos/{{ c.id }}/{{ p }}" target="_blank" rel="noopener">
+        <img src="/photos/{{ c.id }}/{{ p }}" alt="Photo {{ loop.index }} from {{ c.name }} {{ c.year }}" loading="lazy">
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if c.teams %}
+<section class="section">
+  <div class="wrap narrow">
+    <h2 class="section-title">Teams</h2>
+    <table>
+      <thead><tr><th>Team</th><th>Members</th><th>Rank</th></tr></thead>
+      <tbody>
+        {% for t in c.teams %}
+        <tr><td><strong>{{ t.name }}</strong></td><td>{{ (t.members or [])|join(", ") }}</td><td>{{ t.rank or "" }}</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endif %}
+{% endblock %}

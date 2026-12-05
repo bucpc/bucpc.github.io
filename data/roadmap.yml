@@ -1,0 +1,16 @@
+# "New to competitive programming? Start here." Shown as numbered steps.
+
+- title: Pick one language and learn its basics
+  text: C++ is the most common in contests; Python is fine to start. Learn input/output, arrays, loops, sorting and maps.
+
+- title: Solve your first 30 problems
+  text: Work through the introductory section of the CSES Problem Set or the Bronze level of the USACO Guide.
+
+- title: Join a live contest
+  text: Enter a Codeforces Div. 3/Div. 4 or an AtCoder Beginner Contest. Your score doesn't matter; finishing one does.
+
+- title: Read the editorial and upsolve
+  text: After each contest, solve one problem you couldn't do during it. This is where most improvement happens.
+
+- title: Take CS312 and join an ICPC team
+  text: The course covers the core algorithms. ICPC teams form each fall; ask on Discord.

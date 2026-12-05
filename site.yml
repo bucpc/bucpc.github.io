@@ -1,0 +1,48 @@
+# ─────────────────────────────────────────────────────────────
+#  General club settings. Edit the values; keep the keys.
+#  Lines marked TODO still hold placeholders.
+# ─────────────────────────────────────────────────────────────
+
+name: Boston University Competitive Programming Club
+short_name: BUCPC
+tagline: Solve hard problems. Compete as a team. Get better every contest.
+url: https://bucpc.github.io
+repo: https://github.com/bucpc/bucpc.github.io
+
+# Use an invite that NEVER expires (Discord: Invite People → Edit invite link
+# → Expire after: Never). Expired invites are the #1 way club sites break.
+discord_invite: https://discord.gg/k7rJQAAFCZ
+
+# Optional: shows a live "members online" widget. Discord: Server Settings →
+# Widget → Enable Server Widget, then copy the Server ID here. Leave empty to hide.
+discord_server_id: ""
+
+email: bucpc@bu.edu                                  # TODO: real club email
+
+course:
+  code: CS312
+  title: Competitive Programming
+  description: The official Boston University course on competitive programming.  # TODO: refine
+  url: https://www.bu.edu/cs/                        # TODO: link to the course page
+
+# Google Form alumni use to tell us where they are now (see MAINTAINING.md).
+alumni_form_url: https://forms.gle/mgHTGwp8tnhsKAfj9
+
+sponsor:
+  # Leave enabled even before you have sponsors.
+  enabled: true
+  heading: Sponsor us
+  text: >-
+    Donations go through the Boston University Computer Science department and
+    fund our students directly: ICPC registration, travel to regionals, and
+    food at practice contests.
+  donate_url: ""       # TODO: department gift link, once confirmed. Empty = show the contact button only.
+  contact_email: bucpc@bu.edu                        # TODO
+
+# Leaderboard: "most improved this semester" on Codeforces.
+# Semesters are detected automatically (Spring: Jan–May, Summer: Jun–Aug,
+# Fall: Sep–Dec). To override, uncomment and set both lines:
+# semester_name: Fall 2026
+# semester_start: 2026-09-02
+leaderboard:
+  show_top: 3

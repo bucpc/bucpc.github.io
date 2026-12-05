@@ -1,0 +1,54 @@
+# ─────────────────────────────────────────────────────────────
+#  Competitions we took part in. Add new ones at the TOP.
+#
+#  id         required  unique, lowercase-with-dashes. Photos go in photos/<id>/
+#  name       required
+#  year       required
+#  date       optional  YYYY-MM-DD
+#  location   optional
+#  result     optional  one line shown in the list
+#  highlight  optional  true = featured in "Highlights" at the top of the page
+#  details    optional  longer text for the competition's own page
+#  teams      optional  list of teams (name, members, rank)
+#  link       optional  official results / scoreboard
+#
+#  ⚠ SAMPLE DATA — replace with real competitions.
+# ─────────────────────────────────────────────────────────────
+
+- id: 2025-icpc-na-northeast
+  name: ICPC North America Northeast Regional
+  year: 2025
+  date: 2025-11-08
+  location: Sample University
+  result: 3 teams · best placement 12th
+  highlight: true
+  details: >-
+    Our largest delegation yet. Nine students across three teams spent five
+    hours on twelve problems.
+  teams:
+    - name: Off By One
+      members: [Student A, Student B, Student C]
+      rank: 12
+    - name: Segfault Society
+      members: [Student D, Student E, Student F]
+      rank: 31
+    - name: TLE
+      members: [Student G, Student H, Student I]
+      rank: 47
+  link: https://icpc.global
+
+- id: 2025-spring-practice-contest
+  name: Spring Club Practice Contest
+  year: 2025
+  date: 2025-04-12
+  location: Boston University
+  result: 24 participants
+  details: An internal contest open to all BU students.
+
+- id: 2024-icpc-na-northeast
+  name: ICPC North America Northeast Regional
+  year: 2024
+  date: 2024-11-09
+  result: 2 teams · best placement 20th
+  highlight: true
+  link: https://icpc.global

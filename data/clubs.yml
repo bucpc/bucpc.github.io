@@ -1,0 +1,9 @@
+# Other BU clubs that run competitions (hackathons, CTFs, math contests...).
+#
+# name  required
+# url   required
+# what  required  one line: what kind of competition
+
+- name: Upsilon Pi Epsilon (UPE) at BU
+  url: https://upe.bu.edu
+  what: Computing honor society with a long history of supporting BU at ICPC.

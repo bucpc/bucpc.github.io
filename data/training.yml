@@ -1,0 +1,29 @@
+# Places to practice. Shown in the "Train" section.
+
+- name: Codeforces
+  url: https://codeforces.com
+  why: Weekly rated contests. This is where our leaderboard comes from.
+
+- name: LeetCode
+  url: https://leetcode.com
+  why: Interview-style problems and weekly contests.
+
+- name: CSES Problem Set
+  url: https://cses.fi/problemset/
+  why: About 300 classic problems grouped by topic. Great for fundamentals.
+
+- name: USACO Guide
+  url: https://usaco.guide
+  why: A free, structured roadmap from beginner to advanced.
+
+- name: AtCoder
+  url: https://atcoder.jp
+  why: Clean, well-written problems. Beginner Contests every weekend.
+
+- name: Kattis
+  url: https://open.kattis.com
+  why: Archive of past ICPC problems, on the judge ICPC uses.
+
+- name: CP-Algorithms
+  url: https://cp-algorithms.com
+  why: Reference explanations of the standard algorithms.
