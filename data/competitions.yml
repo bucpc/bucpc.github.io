@@ -49,7 +49,7 @@
     NAC is the major qualifier for the ICPC World Finals.
   teams:
     - name: Boston Terriers
-    members: [Manny Wang, Ian Ding, Champ Laksanawisit]
+      members: [Manny Wang, Ian Ding, Champ Laksanawisit]
   link: https://nac.icpc.global/scoreboard/2026/nac/index.html
   
 - id: 2025-spring-practice-contest
