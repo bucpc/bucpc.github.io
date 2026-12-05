@@ -20,7 +20,7 @@
   year: 2026
   date: 2026-11-09
   location: Northeastern University
-  result: 4 teams · best placement 9th
+  result: 4 teams · best placement 9th 
   highlight: true
   details: >-
     Four teams spent five hours on fourteen problems.
@@ -39,6 +39,19 @@
       rank: 17
   link: https://east.na.icpc.global/scoreboard/2026/eastdiv/index_Northeastern%20University.html
 
+- id: 2026-icpc-nac
+  name: ICPC North America Championship
+  year: 2026
+  date: 2026-03-23
+  location: University of Central Florida
+  result: 43th place
+  details: >-
+    NAC is the major qualifier for the ICPC World Finals.
+  teams:
+    - name: Boston Terriers
+    members: [Manny Wang, Ian Ding, Champ Laksanawisit]
+  link: https://nac.icpc.global/scoreboard/2026/nac/index.html
+  
 - id: 2025-spring-practice-contest
   name: Spring Club Practice Contest
   year: 2025
