@@ -8,14 +8,11 @@
 #  ⚠ SAMPLE DATA — replace with real members.
 # ─────────────────────────────────────────────────────────────
 
-- name: Student A
-  codeforces: example_handle_1
+- name: Champ Laksanawisit
+  codeforces: 36champ
 
-- name: Student B
-  codeforces: example_handle_2
+- name: Luis Carvalho
+  codeforces: lfcarv
 
-- name: Student C
-  codeforces: example_handle_3
-
-- name: Student D
-  codeforces: example_handle_4
+- name: Justin Li
+  codeforces: justinli500
