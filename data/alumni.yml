@@ -12,18 +12,14 @@
 #  ⚠ SAMPLE DATA — replace with real alumni.
 # ─────────────────────────────────────────────────────────────
 
-- name: Alex Sample
+- name: Ian Ding
   class: 2025
-  now: Software Engineer @ Example Corp
+  now: Software Engineer @ Amazon
   as_of: 2026
-  linkedin: https://www.linkedin.com/
+  linkedin: https://www.linkedin.com/in/ian-ding-301aab236/
 
-- name: Jordan Placeholder
+- name: Mutiraj Laksanawisit
   class: 2025
-  now: PhD student in Theory of Computation @ Example University
+  now: PhD student in Theory of Computation @ Boston University
   as_of: 2026
-
-- name: Sam Demo
-  class: 2024
-  now: Quant Developer @ Sample Capital
-  as_of: 2025
+  linkedin: https://www.linkedin.com/in/mutiraj-laksanawisit-4b95b6330/
