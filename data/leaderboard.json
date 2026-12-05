@@ -1,12 +1,21 @@
 {
   "semester": "Fall 2026",
   "start": "2026-09-01",
-  "entries": [],
-  "unranked": [],
-  "invalid_handles": [
-    "example_handle_1",
-    "example_handle_2",
-    "example_handle_3",
-    "example_handle_4"
-  ]
+  "entries": [
+    {
+      "handle": "justinli500",
+      "name": "Justin Li",
+      "rank": "newbie",
+      "rank_class": "r-newbie",
+      "delta": 510,
+      "rating": 920,
+      "baseline": 410,
+      "contests": 2
+    }
+  ],
+  "unranked": [
+    "36champ",
+    "lfcarv"
+  ],
+  "invalid_handles": []
 }
