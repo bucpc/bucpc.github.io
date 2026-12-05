@@ -15,29 +15,29 @@
 #  ⚠ SAMPLE DATA — replace with real competitions.
 # ─────────────────────────────────────────────────────────────
 
-- id: 2025-icpc-na-northeast
+- id: 2026-icpc-nena
   name: ICPC North America Northeast Regional
-  year: 2025
-  date: 2025-11-08
-  location: Sample University
-  result: 3 teams · best placement 12th
+  year: 2026
+  date: 2026-11-09
+  location: Northeastern University
+  result: 4 teams · best placement 9th
   highlight: true
   details: >-
-    Four teams spent five hours on twelve problems.
+    Four teams spent five hours on fourteen problems.
   teams:
-    - name: Penguins going to win like were peng-win
-      members: [Thun Jirachaisri, Justin Jiawei Li, Saniya Kureshi]
-      rank: 12
     - name: The Sirs Berus
       members: [Luis Francisco Carvalho, Filippo Nicolai, Jay Patel]
-      rank: 31
+      rank: 9
     - name: Linearizability
       members: [Hoang Anh Vu, Alice Adil, Bivan Prajapati]
-      rank: 47
+      rank: 11
     - name: Jina-ric Algorithms
       members: [Jina Park, Fangying Zhong, Runbin Zhou]
-      rank: 47
-  link: https://icpc.global
+      rank: 15
+    - name: Penguins going to win like were peng-win
+      members: [Thun Jirachaisri, Justin Jiawei Li, Saniya Kureshi]
+      rank: 17
+  link: https://east.na.icpc.global/scoreboard/2026/eastdiv/index_Northeastern%20University.html
 
 - id: 2025-spring-practice-contest
   name: Spring Club Practice Contest
