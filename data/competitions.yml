@@ -23,17 +23,19 @@
   result: 3 teams · best placement 12th
   highlight: true
   details: >-
-    Our largest delegation yet. Nine students across three teams spent five
-    hours on twelve problems.
+    Four teams spent five hours on twelve problems.
   teams:
-    - name: Off By One
-      members: [Student A, Student B, Student C]
+    - name: Penguins going to win like were peng-win
+      members: [Thun Jirachaisri, Justin Jiawei Li, Saniya Kureshi]
       rank: 12
-    - name: Segfault Society
-      members: [Student D, Student E, Student F]
+    - name: The Sirs Berus
+      members: [Luis Francisco Carvalho, Filippo Nicolai, Jay Patel]
       rank: 31
-    - name: TLE
-      members: [Student G, Student H, Student I]
+    - name: Linearizability
+      members: [Hoang Anh Vu, Alice Adil, Bivan Prajapati]
+      rank: 47
+    - name: Jina-ric Algorithms
+      members: [Jina Park, Fangying Zhong, Runbin Zhou]
       rank: 47
   link: https://icpc.global
 
