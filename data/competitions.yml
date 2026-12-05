@@ -50,6 +50,7 @@
   teams:
     - name: Boston Terriers
       members: [Manny Wang, Ian Ding, Champ Laksanawisit]
+      rank: 43
   link: https://nac.icpc.global/scoreboard/2026/nac/index.html
   
 - id: 2025-spring-practice-contest
