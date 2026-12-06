@@ -1,6 +1,5 @@
 {
-  "semester": "Fall 2026",
-  "start": "2026-09-01",
+  "window_days": 180,
   "entries": [
     {
       "handle": "justinli500",
@@ -11,13 +10,31 @@
       "rating": 920,
       "baseline": 410,
       "contests": 2
+    },
+    {
+      "handle": "lfcarv",
+      "name": "Luis Carvalho",
+      "rank": "newbie",
+      "rank_class": "r-newbie",
+      "delta": 319,
+      "rating": 772,
+      "baseline": 453,
+      "contests": 2
+    },
+    {
+      "handle": "36champ",
+      "name": "Champ Laksanawisit",
+      "rank": "international master",
+      "rank_class": "r-master",
+      "delta": -53,
+      "rating": 2304,
+      "baseline": 2357,
+      "contests": 2
     }
   ],
   "unranked": [
-    "36champ",
     "ianding",
     "januarioccp",
-    "lfcarv",
     "mannyw"
   ],
   "invalid_handles": []
