@@ -61,6 +61,20 @@
   result: 24 participants
   details: An internal contest open to all BU students.
 
+- id: 2024-icpc-nac
+  name: ICPC North America Championship
+  year: 2024
+  date: 2026-03-23
+  location: University of Central Florida
+  result: 23th place
+  details: >-
+    NAC is the major qualifier for the ICPC World Finals.
+  teams:
+    - name: Massachusetts Institute of Terriers
+      members: [Yi Du, Mingyuan Sun, Champ Laksanawisit]
+      rank: 43
+  link: https://nac.icpc.global/scoreboard/2026/nac/index.html
+  
 - id: 2024-icpc-na-northeast
   name: ICPC North America Northeast Regional
   year: 2024
