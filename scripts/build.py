@@ -22,7 +22,7 @@ OUT = ROOT / "_site"
 DATA = ROOT / "data"
 PHOTOS = ROOT / "photos"
 PHOTO_EXT = {".jpg", ".jpeg", ".png", ".webp"}
-MAX_PHOTOS = 5
+MAX_PHOTOS = 6
 
 errors: list[str] = []
 warnings: list[str] = []
