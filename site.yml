@@ -32,11 +32,10 @@ sponsor:
   # Leave enabled even before you have sponsors.
   enabled: true
   heading: Sponsor us
-    text: >-
-      Donations go through the Boston University Computer Science department and
-      fund our students directly: ICPC registration, travel to regionals, and
-      food at practice contests. When you donate, please write "BUCPC" in the
-      Additional Details box so your gift reaches the club.
+  text: >-
+    Donations go through the Boston University Computer Science department and
+    fund our students directly: ICPC registration, travel to regionals, and
+    food at practice contests.
   donate_url: ""       # TODO: department gift link, once confirmed. Empty = show the contact button only.
   contact_email: bucpc01@gmail.com                       # Real club email
 
