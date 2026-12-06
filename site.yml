@@ -25,8 +25,8 @@ course:
   description: The official Boston University course on competitive programming.  # TODO: refine
   url: https://www.bu.edu/cs/                        # TODO: link to the course page
 
-# Google Form alumni use to tell us where they are now (see MAINTAINING.md).
-alumni_form_url: https://forms.gle/mgHTGwp8tnhsKAfj9
+# Alumni use pull request to tell us where they are now (see MAINTAINING.md).
+alumni_form_url: https://github.com/bucpc/bucpc.github.io/blob/main/data/alumni.yml
 
 sponsor:
   # Leave enabled even before you have sponsors.

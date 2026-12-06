@@ -49,8 +49,7 @@ pull request, which is the review step you want anyway.
 
 ## 🎓 Every May, at graduation (about 20 minutes)
 
-- [ ] Send the alumni Google Form to graduating members and post it on Discord.
-- [ ] Copy new responses (only those who gave consent) into `data/alumni.yml`.
+- [ ] Ask graduating members on Discord to submit a pull request to `data/alumni.yml`.
       For old entries whose job changed, update `now` and `as_of`.
 - [ ] **Hand off ownership:** invite next year's officers as org owners. Remove graduating
       officers only once at least two new owners have accepted.
