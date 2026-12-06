@@ -4,12 +4,14 @@
 #
 #  name        required  how you want to appear
 #  codeforces  required  your Codeforces handle (exact spelling)
+#  atcoder     optional  your AtCoder handle (exact spelling)
 #
 #  ⚠ SAMPLE DATA — replace with real members.
 # ─────────────────────────────────────────────────────────────
 
 - name: Champ Laksanawisit
   codeforces: 36champ
+  atcoder: 36champ
 
 - name: Luis Carvalho
   codeforces: lfcarv
@@ -25,6 +27,8 @@
 
 - name: Tiago Januario
   codeforces: januarioccp
+  atcoder: januarioccp
 
 - name: Thun Jirachaisri
   codeforces: blackslex
+  atcoder: blackslex
