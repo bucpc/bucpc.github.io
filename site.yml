@@ -17,7 +17,7 @@ discord_invite: https://discord.gg/k7rJQAAFCZ
 # Widget → Enable Server Widget, then copy the Server ID here. Leave empty to hide.
 discord_server_id: ""
 
-email: bucpc01@gmail.com                                  # TODO: real club email
+email: bucpc01@gmail.com                                  # Real club email
 
 course:
   code: CS312
@@ -37,7 +37,7 @@ sponsor:
     fund our students directly: ICPC registration, travel to regionals, and
     food at practice contests.
   donate_url: ""       # TODO: department gift link, once confirmed. Empty = show the contact button only.
-  contact_email: bucpc01@gmail.com                       # TODO
+  contact_email: bucpc01@gmail.com                       # Real club email
 
 # Leaderboard: "most improved" in the last 180 days on Codeforces.
 leaderboard:
