@@ -43,8 +43,7 @@ pull request, which is the review step you want anyway.
 
 ## 📅 Start of each semester (2 minutes)
 
-- [ ] Nothing to change. The leaderboard resets by itself
-      (Spring: Jan 1 · Summer: Jun 1 · Fall: Sep 1).
+- [ ] Nothing resets. The boards always show the last 180 days.
 - [ ] Post on Discord: *"Want to be on the leaderboard? Add your Codeforces handle to
       `data/members.yml` with a pull request."* Link: `https://github.com/bucpc/bucpc.github.io/edit/main/data/members.yml`
 

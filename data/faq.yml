@@ -17,7 +17,13 @@
   a: Yes. It builds the speed and fluency with data structures and algorithms that technical interviews test.
 
 - q: How do I get on the leaderboard?
-  a: Add your name and Codeforces handle to data/members.yml with a pull request. The board shows who improved their rating the most this semester.
+  a: Add your name and Codeforces handle to data/members.yml with a pull request. The board shows who improved their rating the most in the last 180 days.
 
 - q: Why do new Codeforces accounts climb the leaderboard so fast?
   a: Codeforces gives every new account a rating boost over its first 6 rated contests, so newcomers often show big gains early on. That's intended. The board exists to motivate new members. For a fair start, we measure a newcomer's gain from their rating after their first contest, not from zero. Veterans, your gains are smaller but harder-earned!
+
+- q: What is the Grind Award?
+  a: It goes to the members who entered the most rated Codeforces contests in the last 180 days, whatever their rating. Only rated contests count; practice problems, virtual contests and unrated rounds don't. A contest that costs you rating still counts, because showing up is the point. Ties go to the bigger rating gain.
+
+- q: Why did my gain drop even though I didn't compete?
+  a: The boards look at a rolling 180-day window. When an old contest falls out of the window, its rating change leaves with it, so gains can shrink over time. Entering new contests keeps you moving.

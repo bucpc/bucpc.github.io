@@ -46,3 +46,4 @@ sponsor:
 # semester_start: 2026-09-02
 leaderboard:
   show_top: 3
+  window_days: 180    # rolling window: only contests from the last 180 days count

@@ -30,7 +30,7 @@ scripts/resize_photos.py        ← shrinks photos and strips GPS data
 .github/workflows/site.yml      ← runs all of the above and publishes to GitHub Pages
 ```
 
-Leaderboard: *most improved this semester* = current Codeforces rating minus
+Leaderboard: *most improved over the last 180 days* = current Codeforces rating minus
 the rating at the start of the semester. Only members with a rated contest this
 semester are ranked. Details are at the top of `scripts/update_leaderboard.py`.
 

@@ -42,26 +42,48 @@
 </section>
 {% endif %}
 
-{# ── Leaderboard ──────────────────────────────────────── #}
+{# ── Leaderboards ─────────────────────────────────────── #}
 <section id="leaderboard" class="section">
   <div class="wrap">
-    <h2 class="section-title"><span class="num">02</span> Most improved this semester</h2>
+    <h2 class="section-title"><span class="num">02</span> Leaderboards</h2>
     {% if leaderboard and leaderboard.entries %}
+    {% set window = leaderboard.window_days|default(180) %}
+    {% set grind = leaderboard.entries|sort(attribute='handle')|sort(attribute='delta', reverse=true)|sort(attribute='contests', reverse=true) %}
     <p class="section-sub">
-      Codeforces rating gained since the start of {{ leaderboard.semester }} ({{ leaderboard.start }}).
-      Updated daily. New accounts get a Codeforces rating boost (<a href="#faq">see FAQ</a>).
+      Rated Codeforces contests in the last {{ window }} days. Updated daily.
     </p>
-    <ol class="podium">
-      {% for e in leaderboard.entries[:top_n] %}
-      <li class="podium-item place-{{ loop.index }}">
-        <span class="place">#{{ loop.index }}</span>
-        <span class="delta {{ 'neg' if e.delta < 0 }}">{{ "%+d"|format(e.delta) }}</span>
-        <a class="handle {{ e.rank_class }}" href="https://codeforces.com/profile/{{ e.handle }}">{{ e.handle }}</a>
-        <span class="who">{{ e.name }}</span>
-        <span class="meta">{{ e.rating }} · {{ e.rank }} · {{ e.contests }} contest{{ "s" if e.contests != 1 }}</span>
-      </li>
-      {% endfor %}
-    </ol>
+    <div class="boards">
+      <div class="board">
+        <h3 class="board-title">Most improved</h3>
+        <p class="small">Rating gained over the last {{ window }} days. New accounts get a Codeforces boost (<a href="#faq">see FAQ</a>).</p>
+        <ol class="podium">
+          {% for e in leaderboard.entries[:top_n] %}
+          <li class="podium-item place-{{ loop.index }}">
+            <span class="place">#{{ loop.index }}</span>
+            <span class="delta {{ 'neg' if e.delta < 0 }}">{{ "%+d"|format(e.delta) }}</span>
+            <a class="handle {{ e.rank_class }}" href="https://codeforces.com/profile/{{ e.handle }}">{{ e.handle }}</a>
+            <span class="who">{{ e.name }}</span>
+            <span class="meta">{{ e.rating }} · {{ e.rank }}</span>
+          </li>
+          {% endfor %}
+        </ol>
+      </div>
+      <div class="board">
+        <h3 class="board-title">Grind Award</h3>
+        <p class="small">Most rated contests entered in the last {{ window }} days. Ties go to the bigger rating gain.</p>
+        <ol class="podium">
+          {% for e in grind[:top_n] %}
+          <li class="podium-item place-{{ loop.index }}">
+            <span class="place">#{{ loop.index }}</span>
+            <span class="delta">{{ e.contests }}</span>
+            <a class="handle {{ e.rank_class }}" href="https://codeforces.com/profile/{{ e.handle }}">{{ e.handle }}</a>
+            <span class="who">{{ e.name }}</span>
+            <span class="meta">contest{{ "s" if e.contests != 1 }} · {{ "%+d"|format(e.delta) }} rating</span>
+          </li>
+          {% endfor %}
+        </ol>
+      </div>
+    </div>
     {% if leaderboard.entries|length > top_n or leaderboard.unranked %}
     <details class="full-board">
       <summary>Full board ({{ leaderboard.entries|length }} ranked{% if leaderboard.unranked %}, {{ leaderboard.unranked|length }} yet to compete{% endif %})</summary>
@@ -86,9 +108,9 @@
     </details>
     {% endif %}
     {% else %}
-    <p class="empty">The board fills in after the first rated Codeforces contest of the semester. Enter one!</p>
+    <p class="empty">The boards fill in after the first rated Codeforces contest. Enter one!</p>
     {% endif %}
-    <p class="small">Want to be on the board? Add your handle to <code>data/members.yml</code> with a
+    <p class="small">Want to be on the boards? Add your handle to <code>data/members.yml</code> with a
       <a href="{{ site.repo }}/edit/main/data/members.yml">pull request</a>.</p>
   </div>
 </section>

@@ -105,6 +105,11 @@ img { max-width: 100%; display: block; }
 @media (max-width: 720px) { .podium { grid-template-columns: 1fr; } }
 .podium-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem; display: flex; flex-direction: column; gap: .15rem; position: relative; }
 .podium-item.place-1 { border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 10%, var(--card)), var(--card) 60%); }
+.boards { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 1rem; }
+@media (max-width: 860px) { .boards { grid-template-columns: 1fr; } }
+.board-title { font-size: 1.15rem; margin-bottom: .15rem; }
+.board .small { margin-bottom: .75rem; }
+.board .podium { grid-template-columns: 1fr; }
 .place { font-family: var(--mono); color: var(--muted); font-size: .85rem; }
 .delta { font-family: var(--mono); font-size: 2rem; font-weight: 800; color: var(--ok); line-height: 1.1; }
 .handle { font-family: var(--mono); font-weight: 700; text-decoration: none; }

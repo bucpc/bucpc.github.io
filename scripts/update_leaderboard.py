@@ -49,18 +49,10 @@ def rank_for(rating: int) -> tuple[str, str]:
     return "newbie", "r-newbie"
 
 
-def current_semester(today: dt.date, site: dict) -> tuple[str, dt.date]:
-    """Spring: Jan–May, Summer: Jun–Aug, Fall: Sep–Dec. site.yml can override."""
-    if site.get("semester_start"):
-        start = site["semester_start"]
-        if isinstance(start, str):
-            start = dt.date.fromisoformat(start)
-        return str(site.get("semester_name") or f"semester starting {start}"), start
-    if today.month <= 5:
-        return f"Spring {today.year}", dt.date(today.year, 1, 1)
-    if today.month <= 8:
-        return f"Summer {today.year}", dt.date(today.year, 6, 1)
-    return f"Fall {today.year}", dt.date(today.year, 9, 1)
+def window_start(today: dt.date, site: dict) -> tuple[int, dt.date]:
+    """Rolling window: contests from the last N days count (default 180)."""
+    days = int((site.get("leaderboard") or {}).get("window_days", 180))
+    return days, today - dt.timedelta(days=days)
 
 
 def score(history: list[dict], start_ts: int) -> dict | None:
@@ -97,7 +89,7 @@ def main() -> int:
     members = yaml.safe_load((ROOT / "data" / "members.yml").read_text()) or []
     members = [m for m in members if isinstance(m, dict) and m.get("codeforces")]
 
-    semester, start = current_semester(dt.date.today(), site)
+    days, start = window_start(dt.date.today(), site)
     start_ts = int(dt.datetime.combine(start, dt.time(), tzinfo=dt.timezone.utc).timestamp())
 
     session = requests.Session()
@@ -129,8 +121,7 @@ def main() -> int:
 
     entries.sort(key=lambda e: (-e["delta"], -e["contests"], e["handle"].lower()))
     result = {
-        "semester": semester,
-        "start": start.isoformat(),
+        "window_days": days,
         "entries": entries,
         "unranked": sorted(unranked, key=str.lower),
         "invalid_handles": invalid,
