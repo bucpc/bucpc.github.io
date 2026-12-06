@@ -52,14 +52,6 @@
       members: [Manny Wang, Ian Ding, Champ Laksanawisit]
       rank: 43
   link: https://nac.icpc.global/scoreboard/2026/nac/index.html
-  
-- id: 2025-spring-practice-contest
-  name: Spring Club Practice Contest
-  year: 2025
-  date: 2025-04-12
-  location: Boston University
-  result: 24 participants
-  details: An internal contest open to all BU students.
 
 - id: 2024-icpc-nac
   name: ICPC North America Championship
@@ -75,10 +67,17 @@
       rank: 27
   link: https://nac.icpc.global/year2024/
   
-- id: 2024-icpc-na-northeast
+- id: 2024-icpc-nena
   name: ICPC North America Northeast Regional
   year: 2024
-  date: 2024-11-09
-  result: 2 teams · best placement 20th
-  highlight: true
-  link: https://icpc.global
+  date: 2023-10-29
+  location: Northeastern University
+  result: Advanced to the Nationals
+  result: 6th place
+  details: >-
+    Our team advanced to the ICPC North America Championship
+  teams:
+    - name: Massachusetts Institute of Terriers
+      members: [Yi Du, Mingyuan Sun, Champ Laksanawisit]
+      rank: 6
+  link: https://naeast23.kattis.com/contests/naeast23/standings/5331
