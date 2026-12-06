@@ -82,7 +82,10 @@ def main() -> int:
     site = load_yaml(ROOT / "site.yml", {})
     competitions = require(load_yaml(DATA / "competitions.yml", []), "competitions.yml", ["id", "name", "year"])
     alumni = require(load_yaml(DATA / "alumni.yml", []), "alumni.yml", ["name", "class", "now", "as_of"])
-    members = require(load_yaml(DATA / "members.yml", []), "members.yml", ["name", "codeforces"])
+    members = require(load_yaml(DATA / "members.yml", []), "members.yml", ["name"])
+    for m in members:
+        if not (m.get("codeforces") or m.get("atcoder")):
+            errors.append(f"members.yml: '{m['name']}' needs a codeforces or atcoder handle (or both).")
     training = require(load_yaml(DATA / "training.yml", []), "training.yml", ["name", "url", "why"])
     clubs = require(load_yaml(DATA / "clubs.yml", []), "clubs.yml", ["name", "url", "what"])
     roadmap = require(load_yaml(DATA / "roadmap.yml", []), "roadmap.yml", ["title", "text"])
@@ -120,10 +123,11 @@ def main() -> int:
 
     alumni.sort(key=lambda a: (-int(a["class"]), str(a["name"]).lower()))
 
-    handles = [str(m["codeforces"]).lower() for m in members]
-    dupes = {h for h in handles if handles.count(h) > 1}
-    if dupes:
-        errors.append(f"members.yml: handle listed twice: {', '.join(sorted(dupes))}")
+    for platform in ("codeforces", "atcoder"):
+        handles = [str(m[platform]).lower() for m in members if m.get(platform)]
+        dupes = {h for h in handles if handles.count(h) > 1}
+        if dupes:
+            errors.append(f"members.yml: {platform} handle listed twice: {', '.join(sorted(dupes))}")
 
     # ── Leaderboard (written by scripts/update_leaderboard.py) ──
     lb_path = DATA / "leaderboard.json"

@@ -105,11 +105,15 @@ img { max-width: 100%; display: block; }
 @media (max-width: 720px) { .podium { grid-template-columns: 1fr; } }
 .podium-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem; display: flex; flex-direction: column; gap: .15rem; position: relative; }
 .podium-item.place-1 { border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 10%, var(--card)), var(--card) 60%); }
-.boards { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 1rem; }
-@media (max-width: 860px) { .boards { grid-template-columns: 1fr; } }
-.board-title { font-size: 1.15rem; margin-bottom: .15rem; }
+.boards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2rem; margin-bottom: 1rem; }
+.board { display: grid; grid-template-rows: subgrid; grid-row: span 3; }
 .board .small { margin-bottom: .75rem; }
-.board .podium { grid-template-columns: 1fr; }
+.board .podium { grid-template-columns: 1fr; grid-auto-rows: 1fr; margin-bottom: 0; }
+@media (max-width: 860px) {
+  .boards { grid-template-columns: minmax(0, 1fr); }
+  .board { margin-bottom: 2rem; }
+}
+.board-title { font-size: 1.15rem; margin-bottom: .15rem; }
 .place { font-family: var(--mono); color: var(--muted); font-size: .85rem; }
 .delta { font-family: var(--mono); font-size: 2rem; font-weight: 800; color: var(--ok); line-height: 1.1; }
 .handle { font-family: var(--mono); font-weight: 700; text-decoration: none; }
@@ -122,6 +126,7 @@ img { max-width: 100%; display: block; }
 /* Codeforces rank colors */
 .r-newbie { color: #9a9a9a; } .r-pupil { color: #3fbf3f; } .r-specialist { color: #03a89e; }
 .r-expert { color: #5b7cff; } .r-cm { color: #c25bd6; } .r-master { color: #ff9c2b; } .r-gm { color: #ff3b3b; }
+.full-board h3 { margin: 1.5rem 0 .5rem; }
 
 /* ── Start here ────────────────────────────── */
 .start-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 2rem; align-items: start; }

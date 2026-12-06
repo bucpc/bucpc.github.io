@@ -46,18 +46,18 @@
 <section id="leaderboard" class="section">
   <div class="wrap">
     <h2 class="section-title"><span class="num">02</span> Leaderboards</h2>
-    {% if leaderboard and leaderboard.entries %}
-    {% set window = leaderboard.window_days|default(180) %}
-    {% set grind = leaderboard.entries|sort(attribute='handle')|sort(attribute='delta', reverse=true)|sort(attribute='contests', reverse=true) %}
-    <p class="section-sub">
-      Rated Codeforces contests in the last {{ window }} days. Updated daily.
-    </p>
+    {% set entries = (leaderboard.entries if leaderboard else []) or [] %}
+    {% set grind = (leaderboard.grind if leaderboard else []) or [] %}
+    {% set window = (leaderboard.window_days if leaderboard else 0) or 180 %}
+    {% if entries or grind %}
+    <p class="section-sub">Rated contests in the last {{ window }} days. Updated daily.</p>
     <div class="boards">
       <div class="board">
         <h3 class="board-title">Most improved</h3>
-        <p class="small">Rating gained over the last {{ window }} days. New accounts get a Codeforces boost (<a href="#faq">see FAQ</a>).</p>
+        <p class="small">Codeforces rating gained. New accounts get a Codeforces boost (<a href="#faq">see FAQ</a>).</p>
+        {% if entries %}
         <ol class="podium">
-          {% for e in leaderboard.entries[:top_n] %}
+          {% for e in entries[:top_n] %}
           <li class="podium-item place-{{ loop.index }}">
             <span class="place">#{{ loop.index }}</span>
             <span class="delta {{ 'neg' if e.delta < 0 }}">{{ "%+d"|format(e.delta) }}</span>
@@ -67,30 +67,38 @@
           </li>
           {% endfor %}
         </ol>
+        {% else %}
+        <p class="empty">No rated Codeforces contests yet.</p>
+        {% endif %}
       </div>
       <div class="board">
         <h3 class="board-title">Grind Award</h3>
-        <p class="small">Most rated contests entered in the last {{ window }} days. Ties go to the bigger rating gain.</p>
+        <p class="small">Most rated contests entered. Ties go to whoever competed most recently.</p>
+        {% if grind %}
         <ol class="podium">
-          {% for e in grind[:top_n] %}
+          {% for g in grind[:top_n] %}
           <li class="podium-item place-{{ loop.index }}">
             <span class="place">#{{ loop.index }}</span>
-            <span class="delta">{{ e.contests }}</span>
-            <a class="handle {{ e.rank_class }}" href="https://codeforces.com/profile/{{ e.handle }}">{{ e.handle }}</a>
-            <span class="who">{{ e.name }}</span>
-            <span class="meta">contest{{ "s" if e.contests != 1 }} · {{ "%+d"|format(e.delta) }} rating</span>
+            <span class="delta">{{ g.contests }}</span>
+            <span class="handle">{{ g.name }}</span>
+            <span class="who">Last contest {{ g.last }}</span>
+            <span class="meta">Codeforces {{ g.cf }} · AtCoder {{ g.ac }}</span>
           </li>
           {% endfor %}
         </ol>
+        {% else %}
+        <p class="empty">No rated contests yet.</p>
+        {% endif %}
       </div>
     </div>
-    {% if leaderboard.entries|length > top_n or leaderboard.unranked %}
+    {% if entries|length > top_n or grind|length > top_n or (leaderboard and leaderboard.unranked) %}
     <details class="full-board">
-      <summary>Full board ({{ leaderboard.entries|length }} ranked{% if leaderboard.unranked %}, {{ leaderboard.unranked|length }} yet to compete{% endif %})</summary>
+      <summary>Full boards</summary>
+      <h3>Most improved (Codeforces)</h3>
       <table>
         <thead><tr><th>#</th><th>Handle</th><th>Name</th><th>Gain</th><th>Rating</th><th>Contests</th></tr></thead>
         <tbody>
-          {% for e in leaderboard.entries %}
+          {% for e in entries %}
           <tr>
             <td>{{ loop.index }}</td>
             <td><a class="handle {{ e.rank_class }}" href="https://codeforces.com/profile/{{ e.handle }}">{{ e.handle }}</a></td>
@@ -103,14 +111,29 @@
         </tbody>
       </table>
       {% if leaderboard.unranked %}
-      <p class="small">No rated contest yet this semester: {{ leaderboard.unranked|join(", ") }}</p>
+      <p class="small">No rated Codeforces contest in this window: {{ leaderboard.unranked|join(", ") }}</p>
       {% endif %}
+      <h3>Grind Award</h3>
+      <table>
+        <thead><tr><th>#</th><th>Name</th><th>Codeforces</th><th>AtCoder</th><th>Total</th></tr></thead>
+        <tbody>
+          {% for g in grind %}
+          <tr>
+            <td>{{ loop.index }}</td>
+            <td>{{ g.name }}</td>
+            <td>{{ g.cf }}</td>
+            <td>{{ g.ac }}</td>
+            <td><strong>{{ g.contests }}</strong></td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
     </details>
     {% endif %}
     {% else %}
-    <p class="empty">The boards fill in after the first rated Codeforces contest. Enter one!</p>
+    <p class="empty">The boards fill in after the first rated contest. Enter one!</p>
     {% endif %}
-    <p class="small">Want to be on the boards? Add your handle to <code>data/members.yml</code> with a
+    <p class="small">Want to be on the boards? Add your handles to <code>data/members.yml</code> with a
       <a href="{{ site.repo }}/edit/main/data/members.yml">pull request</a>.</p>
   </div>
 </section>

@@ -42,10 +42,93 @@
       "contests": 2
     }
   ],
+  "grind": [
+    {
+      "name": "Thun Jirachaisri",
+      "contests": 16,
+      "cf": 14,
+      "ac": 2,
+      "last": "2026-11-22"
+    },
+    {
+      "name": "Justin Li",
+      "contests": 2,
+      "cf": 2,
+      "ac": 0,
+      "last": "2026-09-12"
+    },
+    {
+      "name": "Luis Carvalho",
+      "contests": 2,
+      "cf": 2,
+      "ac": 0,
+      "last": "2026-08-04"
+    },
+    {
+      "name": "Champ Laksanawisit",
+      "contests": 2,
+      "cf": 2,
+      "ac": 0,
+      "last": "2026-06-27"
+    }
+  ],
   "unranked": [
     "ianding",
     "januarioccp",
     "mannyw"
   ],
-  "invalid_handles": []
+  "invalid_handles": [],
+  "cache": {
+    "cf": {
+      "36champ": {
+        "delta": -53,
+        "rating": 2304,
+        "baseline": 2357,
+        "contests": 2,
+        "last": "2026-06-27"
+      },
+      "lfcarv": {
+        "delta": 319,
+        "rating": 772,
+        "baseline": 453,
+        "contests": 2,
+        "last": "2026-08-04"
+      },
+      "justinli500": {
+        "delta": 510,
+        "rating": 920,
+        "baseline": 410,
+        "contests": 2,
+        "last": "2026-09-12"
+      },
+      "mannyw": {
+        "contests": 0
+      },
+      "ianding": {
+        "contests": 0
+      },
+      "januarioccp": {
+        "contests": 0
+      },
+      "blackslex": {
+        "delta": 140,
+        "rating": 1910,
+        "baseline": 1770,
+        "contests": 14,
+        "last": "2026-11-22"
+      }
+    },
+    "ac": {
+      "36champ": {
+        "contests": 0
+      },
+      "januarioccp": {
+        "contests": 0
+      },
+      "blackslex": {
+        "contests": 2,
+        "last": "2026-08-08"
+      }
+    }
+  }
 }
