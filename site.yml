@@ -23,7 +23,7 @@ course:
   code: CS312
   title: Competitive Programming
   description: The official Boston University course on competitive programming.  # TODO: refine
-  url: https://www.bu.edu/cs/                        # TODO: link to the course page
+  url: https://cs-people.bu.edu/januario/teaching/cs312/fa26/                     # Link to the course page for the most recent semester
 
 # Alumni use pull request to tell us where they are now (see MAINTAINING.md).
 alumni_form_url: https://github.com/bucpc/bucpc.github.io/blob/main/data/alumni.yml
