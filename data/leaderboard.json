@@ -22,6 +22,16 @@
       "contests": 2
     },
     {
+      "handle": "blackslex",
+      "name": "Thun Jirachaisri",
+      "rank": "candidate master",
+      "rank_class": "r-cm",
+      "delta": 140,
+      "rating": 1910,
+      "baseline": 1770,
+      "contests": 14
+    },
+    {
       "handle": "36champ",
       "name": "Champ Laksanawisit",
       "rank": "international master",
