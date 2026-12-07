@@ -15,7 +15,7 @@
 - name: Joseph Aoun
   class: 2025
   now: Software Engineer @ Google
-  as_of: 2026
+  as_of: 2027
   linkedin: https://joseph-aoun.github.io
 
 - name: Ian Ding
@@ -23,6 +23,12 @@
   now: Software Engineer @ Amazon
   as_of: 2026
   linkedin: https://www.linkedin.com/in/ian-ding-301aab236/
+
+- name: Manny Wang
+  class: 2026
+  now: Software Engineer @ TikTok
+  as_of: 2026
+  linkedin: https://www.linkedin.com/in/manny-wang-bu/
 
 - name: Mutiraj Laksanawisit
   class: 2026
