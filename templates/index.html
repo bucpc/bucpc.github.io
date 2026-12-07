@@ -201,19 +201,30 @@
 </section>
 
 {# ── Alumni ───────────────────────────────────────────── #}
+{% macro alum(a) %}
+<li class="alum-row">
+  <span class="alum-year">{{ a.class }}</span>
+  <span class="alum-main">
+    <strong>{% if a.linkedin %}<a href="{{ a.linkedin }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}</strong>
+    <span class="muted">{{ a.now }} · as of {{ a.as_of }}</span>
+  </span>
+</li>
+{% endmacro %}
+{% set alumni_visible = 8 %}
 <section id="alumni" class="section">
   <div class="wrap">
     <h2 class="section-title"><span class="num">06</span> Where our alumni are now</h2>
-    <div class="cards cards-alumni">
-      {% for a in alumni %}
-      <article class="card alum">
-        <p class="card-kicker">Class of {{ a.class }}</p>
-        <h3>{% if a.linkedin %}<a href="{{ a.linkedin }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}</h3>
-        <p>{{ a.now }}</p>
-        <p class="small muted">as of {{ a.as_of }}</p>
-      </article>
-      {% endfor %}
-    </div>
+    <ul class="alumni-list">
+      {% for a in alumni[:alumni_visible] %}{{ alum(a) }}{% endfor %}
+    </ul>
+    {% if alumni|length > alumni_visible %}
+    <details class="full-board">
+      <summary>Show all {{ alumni|length }} alumni</summary>
+      <ul class="alumni-list">
+        {% for a in alumni[alumni_visible:] %}{{ alum(a) }}{% endfor %}
+      </ul>
+    </details>
+    {% endif %}
     <p class="small">Former member? <a href="{{ site.alumni_form_url }}">Tell us where you are now</a>.</p>
   </div>
 </section>
