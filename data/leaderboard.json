@@ -26,10 +26,10 @@
       "name": "Thun Jirachaisri",
       "rank": "candidate master",
       "rank_class": "r-cm",
-      "delta": 140,
+      "delta": 186,
       "rating": 1910,
-      "baseline": 1770,
-      "contests": 14
+      "baseline": 1724,
+      "contests": 13
     },
     {
       "handle": "36champ",
@@ -45,8 +45,8 @@
   "grind": [
     {
       "name": "Thun Jirachaisri",
-      "contests": 16,
-      "cf": 14,
+      "contests": 15,
+      "cf": 13,
       "ac": 2,
       "last": "2026-11-22"
     },
@@ -111,10 +111,10 @@
         "contests": 0
       },
       "blackslex": {
-        "delta": 140,
+        "delta": 186,
         "rating": 1910,
-        "baseline": 1770,
-        "contests": 14,
+        "baseline": 1724,
+        "contests": 13,
         "last": "2026-11-22"
       }
     },
