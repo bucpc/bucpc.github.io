@@ -45,9 +45,9 @@
   "grind": [
     {
       "name": "Thun Jirachaisri",
-      "contests": 15,
+      "contests": 14,
       "cf": 13,
-      "ac": 2,
+      "ac": 1,
       "last": "2026-11-22"
     },
     {
@@ -126,7 +126,7 @@
         "contests": 0
       },
       "blackslex": {
-        "contests": 2,
+        "contests": 1,
         "last": "2026-08-08"
       }
     }
