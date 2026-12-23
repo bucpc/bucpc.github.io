@@ -24,12 +24,12 @@
     {
       "handle": "blackslex",
       "name": "Thun Jirachaisri",
-      "rank": "candidate master",
-      "rank_class": "r-cm",
-      "delta": 186,
-      "rating": 1910,
+      "rank": "expert",
+      "rank_class": "r-expert",
+      "delta": 167,
+      "rating": 1891,
       "baseline": 1724,
-      "contests": 13
+      "contests": 14
     },
     {
       "handle": "36champ",
@@ -45,10 +45,10 @@
   "grind": [
     {
       "name": "Thun Jirachaisri",
-      "contests": 14,
-      "cf": 13,
+      "contests": 15,
+      "cf": 14,
       "ac": 1,
-      "last": "2026-11-22"
+      "last": "2026-12-22"
     },
     {
       "name": "Justin Li",
@@ -111,11 +111,11 @@
         "contests": 0
       },
       "blackslex": {
-        "delta": 186,
-        "rating": 1910,
+        "delta": 167,
+        "rating": 1891,
         "baseline": 1724,
-        "contests": 13,
-        "last": "2026-11-22"
+        "contests": 14,
+        "last": "2026-12-22"
       }
     },
     "ac": {
