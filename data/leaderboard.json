@@ -30,16 +30,6 @@
       "rating": 1891,
       "baseline": 1724,
       "contests": 14
-    },
-    {
-      "handle": "36champ",
-      "name": "Champ Laksanawisit",
-      "rank": "international master",
-      "rank_class": "r-master",
-      "delta": -44,
-      "rating": 2304,
-      "baseline": 2348,
-      "contests": 1
     }
   ],
   "grind": [
@@ -63,16 +53,10 @@
       "cf": 2,
       "ac": 0,
       "last": "2026-08-04"
-    },
-    {
-      "name": "Champ Laksanawisit",
-      "contests": 1,
-      "cf": 1,
-      "ac": 0,
-      "last": "2026-06-27"
     }
   ],
   "unranked": [
+    "36champ",
     "ianding",
     "januarioccp",
     "mannyw"
@@ -81,11 +65,7 @@
   "cache": {
     "cf": {
       "36champ": {
-        "delta": -44,
-        "rating": 2304,
-        "baseline": 2348,
-        "contests": 1,
-        "last": "2026-06-27"
+        "contests": 0
       },
       "lfcarv": {
         "delta": 319,
