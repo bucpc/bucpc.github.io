@@ -24,21 +24,31 @@
     {
       "handle": "blackslex",
       "name": "Thun Jirachaisri",
-      "rank": "expert",
-      "rank_class": "r-expert",
-      "delta": 167,
-      "rating": 1891,
+      "rank": "candidate master",
+      "rank_class": "r-cm",
+      "delta": 225,
+      "rating": 1949,
       "baseline": 1724,
-      "contests": 14
+      "contests": 15
+    },
+    {
+      "handle": "36champ",
+      "name": "Champ Laksanawisit",
+      "rank": "international master",
+      "rank_class": "r-master",
+      "delta": 1,
+      "rating": 2305,
+      "baseline": 2304,
+      "contests": 1
     }
   ],
   "grind": [
     {
       "name": "Thun Jirachaisri",
-      "contests": 15,
-      "cf": 14,
+      "contests": 16,
+      "cf": 15,
       "ac": 1,
-      "last": "2026-12-22"
+      "last": "2026-12-29"
     },
     {
       "name": "Justin Li",
@@ -53,10 +63,16 @@
       "cf": 2,
       "ac": 0,
       "last": "2026-08-04"
+    },
+    {
+      "name": "Champ Laksanawisit",
+      "contests": 1,
+      "cf": 1,
+      "ac": 0,
+      "last": "2026-12-29"
     }
   ],
   "unranked": [
-    "36champ",
     "ianding",
     "januarioccp",
     "mannyw"
@@ -65,7 +81,11 @@
   "cache": {
     "cf": {
       "36champ": {
-        "contests": 0
+        "delta": 1,
+        "rating": 2305,
+        "baseline": 2304,
+        "contests": 1,
+        "last": "2026-12-29"
       },
       "lfcarv": {
         "delta": 319,
@@ -91,11 +111,11 @@
         "contests": 0
       },
       "blackslex": {
-        "delta": 167,
-        "rating": 1891,
+        "delta": 225,
+        "rating": 1949,
         "baseline": 1724,
-        "contests": 14,
-        "last": "2026-12-22"
+        "contests": 15,
+        "last": "2026-12-29"
       }
     },
     "ac": {
